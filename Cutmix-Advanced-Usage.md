@@ -2,6 +2,7 @@
 <p>You can pass special configs to the cutmix function to override its behavior.</p>  
   
 ### Rectangle parameters
+<p>Config of rectangle that should be cropped and inserted.</p>  
 
 ```python
 rectangle_info = {
@@ -26,7 +27,8 @@ rectangle_info = {
 ```
   
 ### Boxes parameters
-
+<p>Config of parameters that allow remove box or not.</p>  
+  
 ```python 
 process_box_config = {
     # Maximum allowable overlap threshold. 
