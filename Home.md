@@ -39,7 +39,8 @@ img, boxes, labels = cutmix(bg_img, bg_boxes, bg_labels,
                             fg_img, fg_boxes, fg_labels)  
 ```
   Done.
- 
-## Advansed usage 
+
 <p>You can pass special configs to the cutmix function to override its behavior.</p>  
+
+<p>Cutmix Advanced Usage<a href="https://github.com/TheDenk/augmixations/wiki/Cutmix-Advanced-Usage"></a></p>  
   
