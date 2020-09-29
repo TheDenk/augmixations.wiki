@@ -47,7 +47,10 @@ process_box_config = {
 }
 ```  
   
+<p align="center"><img src="images/cropped_image_and_some_box.png"  title="cropped_image_and_some_box"/></p>
 <p align="center"><img src="images/parameter_max_overlap_area_ratio.png"  title="max_overlap_area_ratio"/></p>  
 <p align="center"><img src="images/parameter_min_height_and_width_result_ratio.png" title="min_height_result_ratio and min_width_result_ratio"/></p>  
 <p align="center"><img src="images/parameter_max_height_and_width_intersection.png" title="max_height_intersection and max_width_intersection"/></p>  
+<p align="center"><img src="images/some_situations_with_box_intersection.png" title="some_situations_with_box_intersection"/></p>  
+  
   
