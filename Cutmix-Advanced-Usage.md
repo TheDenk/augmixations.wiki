@@ -1,5 +1,6 @@
 ## Advansed usage 
 <p>You can pass special configs to the cutmix function to override its behavior.</p>  
+<a href="https://github.com/TheDenk/augmixations/examples/cutmix_example.ipynb">Colab Example</a>  
 
 ### Example with configs  
 
