@@ -1,7 +1,26 @@
 ## Advansed usage 
 <p>You can pass special configs to the cutmix function to override its behavior.</p>  
-  
-### Rectangle parameters
+
+### Example with configs  
+
+```python
+new_img, new_boxes, new_labels = cutmix(
+        bg_img, 
+        bg_boxes,
+        bg_labels,
+        
+        fg_img, 
+        fg_boxes,
+        fg_labels,
+
+        crop_rect_config = crop_rect_config,
+        process_boxes_config = process_box_config,
+        )
+```
+
+## Configs description   
+### Rectangle parameters  
+
 <p>Config of rectangle that should be cropped and inserted.</p>  
 
 ```python
