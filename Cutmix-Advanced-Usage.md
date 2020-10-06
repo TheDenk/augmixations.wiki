@@ -33,10 +33,12 @@ rectangle_info = {
     'crop_max_y': None,  ## By default using 0
 
     'min_rect_h': None,  ## Minimum and maximum rectangle height
+
     'max_rect_h': None,  ## By default is a random value from img_height // 10 to img_height // 3
 
     'min_rect_w': None,  ## Minimum and maximum rectangle width
     'max_rect_w': None,  ## By default is a random value from img_width // 10 to img_width // 3
+
 
     'insert_min_x': None,  ## Minimum and maximum left-top X coordinate for rectangle insert
     'insert_max_x': None,  ## By default is a random value from 0 to image height minus rectangle height
