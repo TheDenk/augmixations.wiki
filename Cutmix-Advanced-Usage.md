@@ -1,10 +1,14 @@
 ## Advansed usage 
-<p>You can pass special configs to the cutmix function to override its behavior.</p>  
-<a href="https://github.com/TheDenk/augmixations/blob/master/examples/cutmix_example.ipynb">Colab Example</a>  
+<p>You can pass special configs to the Cutmix class to override its behavior.</p>  
+<a href="https://github.com/TheDenk/augmixations/blob/master/examples/blots_example.ipynb">Colab Example</a>  
 
 ### Example with configs  
 
 ```python
+from augmixations impor Cutmix
+
+cutmix = Cutmix(rectangle_info, process_box_config)
+
 new_img, new_boxes, new_labels = cutmix(
         bg_img, 
         bg_boxes,
@@ -13,9 +17,6 @@ new_img, new_boxes, new_labels = cutmix(
         fg_img, 
         fg_boxes,
         fg_labels,
-
-        crop_rect_config = crop_rect_config,
-        process_boxes_config = process_box_config,
         )
 ```
 
@@ -26,25 +27,23 @@ new_img, new_boxes, new_labels = cutmix(
 
 ```python
 rectangle_info = {
-    'crop_min_x': None,  ## Minimum and maximum left-top X coordinate for rectangle crop
-    'crop_max_x': None,  ## By default using 0
+    'crop_x': (None, None),  ## Minimum and maximum X coordinate for rectangle crop
+                             ## By default using 0
 
-    'crop_min_y': None,  ## Minimum and maximum left-top Y coordinate for rectangle crop
-    'crop_max_y': None,  ## By default using 0
+    'crop_y': (None, None),  ## Minimum and maximum Y coordinate for rectangle crop
+                             ## By default using 0
 
-    'min_rect_h': None,  ## Minimum and maximum rectangle height
+    'rect_h': (None, None),  ## Minimum and maximum rectangle height
+                             ## By default is a random value from img_height // 10 to img_height // 3
 
-    'max_rect_h': None,  ## By default is a random value from img_height // 10 to img_height // 3
+    'rect_w': (None, None),  ## Minimum and maximum rectangle width
+                             ## By default is a random value from img_width // 10 to img_width // 3
 
-    'min_rect_w': None,  ## Minimum and maximum rectangle width
-    'max_rect_w': None,  ## By default is a random value from img_width // 10 to img_width // 3
+    'insert_x': (None, None),  ## Minimum and maximum X coordinate for rectangle insert
+                               ## By default is a random value from 0 to image height minus rectangle height
 
-
-    'insert_min_x': None,  ## Minimum and maximum left-top X coordinate for rectangle insert
-    'insert_max_x': None,  ## By default is a random value from 0 to image height minus rectangle height
-
-    'insert_min_y': None,  ## Minimum and maximum left-top X coordinate for rectangle insert
-    'insert_max_y': None,  ## By default is a random value from 0 to image width minus rectangle width
+    'insert_y': (None, None),  ## Minimum and maximum X coordinate for rectangle insert
+                               ## By default is a random value from 0 to image width minus rectangle width
 }
 ```
   
