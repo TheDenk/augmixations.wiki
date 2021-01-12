@@ -13,6 +13,7 @@ I wrote dependencies in each description and you should install it by yourself.
 
 Current augmentations:  
   - cutmix (<a href="https://github.com/TheDenk/augmixations/blob/master/examples/cutmix_example.ipynb">Colab Example</a>, <a href="https://github.com/TheDenk/augmixations/wiki/Cutmix-Advanced-Usage">Advanced Usage</a>)  
+  - cutout (<a href="https://github.com/TheDenk/augmixations/blob/master/examples/cutout_example.ipynb">Colab Example</a>, <a href="https://github.com/TheDenk/augmixations/wiki/Cutout-Advanced-Usage">Advanced Usage</a>)  
   - hand written blots (<a href="https://github.com/TheDenk/augmixations/blob/master/examples/blots_example.ipynb">Colab Example</a>, <a href="https://github.com/TheDenk/augmixations/wiki/Blots-Advanced-Usage">Advanced Usage</a>)  
 
 In progress:  
@@ -55,13 +56,13 @@ In progress:
 
   Import:  
 ```python
-from augmixations import Сutmix  
+from augmixations import SmartCutmix  
 ```
   Using:  
 ```python
 #  bg_img - The image into which a rectangle will be inserted  
 #  fg_img - The image from which a random rectangle will be cut 
-cutmix = Cutmix()
+cutmix = SmartCutmix()
 img, boxes, labels = cutmix(bg_img, bg_boxes, bg_labels,
                             fg_img, fg_boxes, fg_labels)  
 ```
@@ -71,6 +72,7 @@ img, boxes, labels = cutmix(bg_img, bg_boxes, bg_labels,
 
 <p>You can pass special configs to the cutmix function to override its behavior.</p>   
 <a href="https://github.com/TheDenk/augmixations/wiki/Cutmix-Advanced-Usage"><p>Cutmix Advanced Usage</p></a>  
+<a href="https://github.com/TheDenk/augmixations/wiki/Cutout-Advanced-Usage"><p>Cutout Advanced Usage</p></a>  
 <a href="https://github.com/TheDenk/augmixations/wiki/Blots-Advanced-Usage"><p>Blots Advanced Usage</p></a>  
 
 ## Contacts

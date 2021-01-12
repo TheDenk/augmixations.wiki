@@ -1,13 +1,13 @@
 ## Advansed usage 
-<p>You can pass special configs to the Cutmix class to override its behavior.</p>  
+<p>You can pass special configs to the SmartCutmix class to override its behavior.</p>  
 <a href="https://github.com/TheDenk/augmixations/blob/master/examples/blots_example.ipynb">Colab Example</a>  
 
 ### Example with configs  
 
 ```python
-from augmixations impor Cutmix
+from augmixations impor SmartCutmix
 
-cutmix = Cutmix(rectangle_info, process_box_config)
+cutmix = SmartCutmix(rectangle_info, process_box_config)
 
 new_img, new_boxes, new_labels = cutmix(
         bg_img, 
