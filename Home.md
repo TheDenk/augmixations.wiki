@@ -9,7 +9,7 @@ Some augmentations that I hasn't found in other repositories and libraries.
 
 Current augmentations:  
   - cutmix (<a href="https://github.com/TheDenk/augmixations/blob/master/examples/cutmix_example.ipynb">Colab Example</a>, <a href="https://github.com/TheDenk/augmixations/wiki/Cutmix-Advanced-Usage">Advanced Usage</a>)  
-  - cutout (<a href="https://github.com/TheDenk/augmixations/blob/master/examples/cutout_example.ipynb">Colab Example</a>, <a href="https://github.com/TheDenk/augmixations/wiki/Cutout-Advanced-Usage">Advanced Usage</a>)  
+  - cutout (<a href="https://github.com/TheDenk/augmixations/blob/master/examples/cutout_example.ipynb">Colab Example</a>, <a href="https://github.com/TheDenk/augmixations/wiki/Cutout-Advanced-Usage">Advanced Usage Not Yet</a>)  
 
 In progress:  
   - mozaic (object detection)  
@@ -25,7 +25,7 @@ In progress:
 <p>
 <img src="images/cutmix_default.png" width="750" height="450" title="Default cutmix"/> 
 </p>  
-<p>  Paper: <a href="https://arxiv.org/abs/1905.04899">https://arxiv.org/abs/1905.04899</a> </p>
+<p><a href="https://arxiv.org/abs/1905.04899">Original Cutmix Paper</a> </p>
 
 ### Current cutmix
 <p>
@@ -55,7 +55,7 @@ img, boxes, labels = cutmix(bg_img, bg_boxes, bg_labels,
 
 <p>You can pass special configs to the cutmix function to override its behavior.</p>   
 <a href="https://github.com/TheDenk/augmixations/wiki/Cutmix-Advanced-Usage"><p>Cutmix Advanced Usage</p></a>  
-<a href="https://github.com/TheDenk/augmixations/wiki/Cutout-Advanced-Usage"><p>Cutout Advanced Usage</p></a>  
+<a href="https://github.com/TheDenk/augmixations/wiki/Cutout-Advanced-Usage"><p>Cutout Advanced Usage Not Yet</p></a>  
 
 ## Contacts
 <p>Issues should be raised directly in the repository. For professional support and recommendations please <a>welcomedenk@gmail.com</a>.</p>
