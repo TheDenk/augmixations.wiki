@@ -1,24 +1,6 @@
 ## Advansed usage 
-<p>You can pass special configs to the SmartCutmix class to override its behavior.</p>  
-<a href="https://github.com/TheDenk/augmixations/blob/master/examples/blots_example.ipynb">Colab Example</a>  
-
-### Example with configs  
-
-```python
-from augmixations impor SmartCutmix
-
-cutmix = SmartCutmix(rectangle_info, process_box_config)
-
-new_img, new_boxes, new_labels = cutmix(
-        bg_img, 
-        bg_boxes,
-        bg_labels,
-        
-        fg_img, 
-        fg_boxes,
-        fg_labels,
-        )
-```
+<p>You can pass special configs to the Cutmix class to override its behavior.</p>  
+<a href="https://github.com/TheDenk/augmixations/blob/master/examples/cutmix_example.ipynb">Colab Example</a>  
 
 ## Configs description   
 ### Rectangle parameters  
@@ -67,6 +49,25 @@ process_box_config = {
     'max_width_intersection': 0.9,
 }
 ```  
+
+### Example with configs  
+  
+```python
+from augmixations impor Cutmix
+
+cutmix = Cutmix(rectangle_info, process_box_config)
+
+new_img, new_boxes, new_labels = cutmix(
+        bg_img, 
+        bg_boxes,
+        bg_labels,
+        
+        fg_img, 
+        fg_boxes,
+        fg_labels,
+        )
+```
+  
   
 <p align="center"><img src="images/cropped_image_and_some_box.png"  title="cropped_image_and_some_box"/></p>
 <p align="center"><img src="images/parameter_max_overlap_area_ratio.png"  title="max_overlap_area_ratio"/></p>  
